@@ -15,8 +15,10 @@ on a **100 x 200 mm** grid.
 | `model/selfcenter_holder_5x_v14.sc` | Parametric SolidCraft design: **source of truth**. Edit this. |
 | `model/selfcenter_holder_5x_v14.step` | STEP export for other CAD tools (not parametric) |
 | `print/selfcenter_holder_5x_v14.3mf` / `.stl` | Print-ready mesh, lying flat at Z = 0 |
-| `images/` | Preview, measured pocket close-up, grooved-bump detail |
+| `images/` | Preview, measured pocket close-up, grooved-bumper detail |
 | `archive/` | 2-pocket spring-thickness test print (1.2 vs 0.8 mm, magnet variant) and the v1 build script |
+
+Part names (frame, pocket, divider, backbone, long/end spring, spring slot, web, bumper, grooves, lead-in chamfer, screw tab) are defined in README.md; use those words.
 
 ## Current design (v14)
 - Overall 112 x 212 x 15 mm (frame 105.6 x 166.1 mm plus 4 screw tabs). Frame height `H` = 15 mm.
